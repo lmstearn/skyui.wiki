@@ -5,9 +5,7 @@ Here you'll find detailed information on the frameworks SkyUI provides for other
 To compile or use SkyUI-based scripts, you'll need additional files that are not included with the main SkyUI package.
 
 Please download and install the SDK that matches the SkyUI version you're using it with.
-* [SkyUI SDK 3.0-beta3](https://docs.google.com/open?id=0B4iEH8ar3jtxOEg5aTNNRGkxZFE) (30th December 2012)
-* [SkyUI SDK 3.0-beta2](https://docs.google.com/open?id=0B4iEH8ar3jtxOVQ1NlFYazBoYU0) (27th December 2012)
-* [SkyUI SDK 3.0-beta1](https://docs.google.com/open?id=0B4iEH8ar3jtxZW1BTXIxZnRNMlU) (26th December 2012)
+* [SkyUI SDK 3.0](https://docs.google.com/open?id=0B4iEH8ar3jtxbHhCMlZTX0p0TGs) (January 4th 2013)
 
 To install, extract the archive to your Data folder.
 
