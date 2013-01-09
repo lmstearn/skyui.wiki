@@ -1,8 +1,12 @@
 ### Version 1.0
 
+
+***
+
 #### Will SkyUI be required to use my mod, if I add a config menu?
 No. Using SkyUI will be optional, but if it's not present, there will be no Mod Configuration Menu. So your menu will simply idle.
 
+***
 
 #### Do I have to create two versions of my mod now? One with the config menu, one without?
 No. You can just add the config menu to your main mod package.
@@ -16,6 +20,7 @@ The MCM has been designed to properly handle the following scenarios:
 
 That being said, we still encourage you to test these cases for yourself. There might still be scenarios we have overlooked, and if so, we would appreciate it if you would report them.
 
+***
 
 #### Should I include the resources from the SkyUI SDK with my mod?
 
@@ -25,6 +30,7 @@ Including SKI_* scripts might lead to conflicts with MCM updates.
 
 If you accidently added SKI_PlayerLoadGameAlias, it's not the end of the world though, as this script is very simple and unlikely to change (ever). Still, you should avoid it in future versions.
 
+***
 
 #### Will you, at some point, decide to change the MCM API and completely and break my old menus?
 
