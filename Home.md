@@ -6,7 +6,6 @@ To compile or use SkyUI-based scripts, you'll need additional files that are not
 
 Please download and install the SDK that matches the SkyUI version you're using it with.
 * [SkyUI SDK 3.1](https://docs.google.com/open?id=0B4iEH8ar3jtxZHFLVzB2VTNqekE) (January 8th 2013)
-* [SkyUI SDK 3.0](https://docs.google.com/open?id=0B4iEH8ar3jtxbHhCMlZTX0p0TGs) (January 4th 2013)
 
 
 
