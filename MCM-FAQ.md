@@ -26,9 +26,9 @@ That being said, we still encourage you to test these cases for yourself. There 
 
 No, you should not include any SKI_* scripts with your mod. Also remember this for SKI_PlayerLoadGameAlias.pex/psc, which the Creation Kit will automatically add when creating a mod archive (BSA). Remove them from the file list before proceeding.
 
-Including SKI_* scripts might lead to conflicts with MCM updates.
+Including SKI_* scripts might lead to conflicts with future MCM updates.
 
-If you accidently added SKI_PlayerLoadGameAlias, it's not the end of the world though, as this script is very simple and unlikely to change (ever). Still, you should avoid packaging it in future versions.
+If you accidently added SKI_PlayerLoadGameAlias, it's not the end of the world though, as this script is very simple and unlikely to change (ever). Still, you should avoid packaging it in later versions.
 
 ***
 
