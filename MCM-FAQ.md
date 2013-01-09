@@ -14,7 +14,7 @@ The MCM has been designed to properly handle the following scenarios:
 * At some point, your mod is removed, and added again later.
 * SKSE is added or removed at any time.
 
-That being said, we still encourage you to test these cases for yourself. There might still be scenarios we have overlooked, and if so, we would appreciate it if you report them.
+That being said, we still encourage you to test these cases for yourself. There might still be scenarios we have overlooked, and if so, we would appreciate it if you would report them.
 
 
 #### Should I include the resources from the SkyUI SDK with my mod?
