@@ -38,4 +38,4 @@ No. Any updates will be backward compatible.
 
 Exceptions are things added during alpha or beta versions, where we try out new features that might not always make it to the final release.
 
-Consequently, whenever we release alpha or beta versions, you should not distribute mods depending features added in those, but rather wait for a stable release.
+Consequently, whenever we release alpha or beta versions, you should not distribute mods depending features added in those, but rather wait for a stable version.
