@@ -3,7 +3,7 @@
 
 ***
 
-#### Will SkyUI be required to use my mod, if I add a config menu?
+#### Will SkyUI be required for using my mod, if I add a config menu?
 No. Using SkyUI will be optional, but if it's not present, there will be no Mod Configuration Menu, so your menu will simply do nothing.
 
 ***
