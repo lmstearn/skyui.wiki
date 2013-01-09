@@ -28,7 +28,7 @@ No, you should not include any SKI_* scripts with your mod. Also remember this f
 
 Including SKI_* scripts might lead to conflicts with MCM updates.
 
-If you accidently added SKI_PlayerLoadGameAlias, it's not the end of the world though, as this script is very simple and unlikely to change (ever). Still, you should avoid it in future versions.
+If you accidently added SKI_PlayerLoadGameAlias, it's not the end of the world though, as this script is very simple and unlikely to change (ever). Still, you should avoid packaging it in future versions.
 
 ***
 
