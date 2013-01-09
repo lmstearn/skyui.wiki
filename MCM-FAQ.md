@@ -12,7 +12,7 @@ The MCM has been designed to properly handle the following scenarios:
 * Your mod is installed first, SkyUI is added later, or the other way around.
 * At some point, SkyUI is removed, and added again later.
 * At some point, your mod is removed, and added again later.
-* SKSE can be added or removed at any time.
+* SKSE is added or removed at any time.
 
 That being said, we still encourage you to test these cases for yourself. There might still be scenarios we have overlooked, and if so, we would appreciate it if you report them.
 
