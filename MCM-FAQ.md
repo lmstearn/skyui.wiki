@@ -48,4 +48,4 @@ One constraint when implementing events like `OnOptionSelect` is that they have 
 
 Or would it? Actually, it would freeze the menu until you close it, because `Wait` only advances while you're not in a menu! The correct function to use would be `Utility.WaitMenuMode(5)`, if you ever wanted to do something like that.
 
-So whenever using latent functions, make sure that they actually return and don't block the script execution indefinitely.
+Whenever using latent functions, make sure that they actually return and don't block the script execution indefinitely.
