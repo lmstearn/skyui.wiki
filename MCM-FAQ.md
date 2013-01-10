@@ -39,3 +39,13 @@ No. Any updates will be backward compatible.
 Exceptions are things added during alpha or beta versions, where we try out new features that might not always make it to the final release.
 
 Consequently, whenever we release alpha or beta versions, you should not distribute mods depending features added in those, but rather wait for a stable version.
+
+***
+
+#### Somehow my menu becomes unresponsive and I have to close and open it again to fix that. What's going on?
+
+One constraint when implementing events like `OnOptionSelect` is that they have to return eventually. So if you, at any point, would add `Utility.Wait(5)`, this would freeze the menu for 5 seconds.
+
+Or would it? Actually, it would freeze the menu until you close it, because `Wait` only advances while you're not in a menu! The correct function to use would be `Utility.WaitMenuMode(5)`, if you ever wanted to do something like that.
+
+So whenever using latent functions, make sure that they actually return and don't block the script execution indefinitely.
