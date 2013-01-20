@@ -146,13 +146,15 @@ In `OnOptionSliderOpen` you have to set up the parameters for the dialog.
 
 Once the user has accepted a new value, `OnOptionSliderAccept` is executed. The dialog may also be canceled, in which case no further event is generated.
 
+With the format string parameter you can embed the slider value in a string, e.g. `"Every {0} hours"`, where `{0}` is replaced by the current value. The number inside the brackets sets the decimal places: A value of 1 with format string `{2}` is displayed as `1.00`.
+
 #### Functions:
 ```
 ; Add
-int function AddSliderOption(string text, float value, string formatString = "")
+int function AddSliderOption(string text, float value, string formatString = "{0}")
 
 ; Change
-function SetSliderOptionValue(int option, float value, string formatString = "")
+function SetSliderOptionValue(int option, float value, string formatString = "{0}")
 
 ; Dialog setup
 function SetSliderDialogStartValue(float value)
