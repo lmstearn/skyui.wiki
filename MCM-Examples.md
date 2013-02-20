@@ -9,4 +9,4 @@ A blank template script so you don't have to start from scratch.
 
 #### SkyUI Config Menu Script
 A live example used in SkyUI.
-* [SKI_ConfigMenu.psc](https://github.com/schlangster/skyui/blob/master/dist/Data/Scripts/Source/SKI_ConfigMenu.psc)
+* [SKI_ConfigMenu.psc](https://github.com/schlangster/skyui/blob/ae6e4c62fe92679d9538adbe46f10861513bd9c7/dist/Data/Scripts/Source/SKI_ConfigMenu.psc)
