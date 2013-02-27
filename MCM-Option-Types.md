@@ -134,7 +134,7 @@ endEvent
 event OnOptionSelect(int option)
 	if (option == toggleOID_B)
 		toggleState = !toggleState
-		SetTextOptionValue(toggleOID_B, toggleState)
+		SetToggleOptionValue(toggleOID_B, toggleState)
 	endIf
 endEvent
 ```
