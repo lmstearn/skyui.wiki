@@ -169,7 +169,7 @@ Y offset = 223 - (imageHeight / 2) = 223 - 128 = 95
 
 To support for multiple languages in your config menu, you can utilize the UI localization capabilities provided by SKSE. This section will explain how this works exactly.
 
-The game itself stores the translated strings in `Data/Interface/Translate_LANGUAGE.txt`, where `LANGUAGE` is replaced by the current game language, i.e. `Translate_ENGLISH.txt`. This file contains lines of key/value pairs for the translated strings, separated by a tab stop. Each key has to start with the `$` sign. Example:
+The game itself stores the translated strings in `Data/Interface/Translations/Translate_LANGUAGE.txt`, where `LANGUAGE` is replaced by the current game language, i.e. `Translate_ENGLISH.txt`. This file contains lines of key/value pairs for the translated strings, separated by a tab stop. Each key has to start with the `$` sign. Example:
 ```
 ...
 $Back	Back
