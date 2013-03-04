@@ -1,8 +1,9 @@
 ##Widget Framework
 #### Version 1.0
 ###Meter Widget
-* Attach `SKI_MeterWidget` to a quest (MyMeterInstance, for instance), set initial properties
-* Add `SKI_MeterWidget property MyMeter auto` to the script which will be controling the meter
+* Make a new script MyMod_MyMeter.psc that contains `scriptname MyMod_MyMeter extends SKI_MeterWidget`
+* Attach `MyMod_MyMeter` to a quest (MyMeterInstance, for instance), set initial properties
+* Add `MyMod_MyMeter property MyMeter auto` to the script which will be controling the meter
 * Fill `MyMeter` with `MyMeterInstance`
 
 All properties of `SKI_MeterWidget` can be accessed and modified at runtime and update accordingly.
