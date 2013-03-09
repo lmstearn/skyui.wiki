@@ -1,3 +1,23 @@
+This guide covers several topics that were not yet covered in the [Quickstart guide](MCM-Quickstart).  
+For details on the referenced functions, see the [API Reference](MCM-API-Reference).
+
+* [Error Code 1: The Skyrim Script Extender (SKSE) is not running...](#ERR_SKSE_MISSING)
+* [Error Code 2: Your Skyrim Script Extender (SKSE) is outdated...](#ERR_SKSE_VERSION_RT)
+* [Error Code 3: Your Skyrim Script Extender (SKSE) scripts are outdated...](#ERR_SKSE_VERSION_SCPT)
+* [Error Code 4: Your Papyrus INI settings are invalid...](#ERR_INI_PAPYRUS)
+* [Error Code 5: Incompatible menu file...](#ERR_SWF_INVALID)
+* [Error Code 6: Menu file version mismatch...](#ERR_SWF_VERSION)
+
+## <a id="ERR_SKSE_MISSING"></a> Script Initialization
+## <a id="ERR_SKSE_VERSION_RT"></a> Script Initialization
+## <a id="ERR_SKSE_VERSION_SCPT"></a> Script Initialization
+## <a id="ERR_INI_PAPYRUS"></a> Script Initialization
+## <a id="ERR_SWF_INVALID"></a> Script Initialization
+## <a id="ERR_SWF_VERSION"></a> Script Initialization
+
+
+#### OnConfigInit
+
 ------------------------------------------------------------
 Problem: There's an error message telling me about a problem with the Skyrim Script Extender (SKSE).
 
