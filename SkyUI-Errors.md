@@ -21,7 +21,9 @@ Install the latest SKSE version as described in the previous solution.
 
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 #### Problem
-The SKSE installation consists of two steps: Installation of the binaries and the Papyrus scripts. Your Papyrus scripts are not matching the SKSE binaries. Either you forgot to install or update them, or an update of the Creation Kit overwrote the files with their originals.
+Setting up SKSE requires two steps: Installing the binaries and the Papyrus scripts.
+
+Your Papyrus scripts are not matching the SKSE binaries. Either you forgot to install or update them, or an update of the Creation Kit overwrote the files with their originals.
 
 #### Solution
 Quoting the SKSE Readme:
