@@ -6,6 +6,14 @@
 * [Error Code 6: Menu file version mismatch...](#ERR_SWF_VERSION)
 
 ## <a id="ERR_SKSE_MISSING"></a> Error Code 1: The Skyrim Script Extender (SKSE) is not running...
+There are two things that can cause this:
+* You didn't install the Skyrim Script Extender (or you installed it incorrectly).
+  Get it from http://skse.silverlock.org/ and follow the included instructions.		
+* Everything was fine before, then Skyrim was patched to a new version and the message started appearing.
+  This is because each new patch also requires an update of SKSE.
+  So just you'll just have to wait until that is released, then get the new version and everything should be back to normal.
+
+If you have problems installing or running SKSE, have a look at Gopher's video guide: http://www.youtube.com/watch?v=xTGnQIiNVqA
 ## <a id="ERR_SKSE_VERSION_RT"></a> Error Code 2: SKSE is outdated...
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
@@ -13,18 +21,7 @@
 ## <a id="ERR_SWF_VERSION"></a> Error Code 6: Menu file version mismatch...
 
 ------------------------------------------------------------
-Problem: There's an error message telling me about a problem with the Skyrim Script Extender (SKSE).
 
-Solution: There are two things that can cause this:
-	1)	You didn't install the Skyrim Script Extender (or you installed it incorrectly).
-		Get it from http://skse.silverlock.org/ and follow the included instructions.
-		
-	2)	Everything was fine before, then Skyrim was patched to a new version and the message started appearing.
-		This is because each new patch also requires an update of SKSE. So just you'll just have to wait until that is released, then
-		get the new version and everything should be back to normal.
-
-	If you have problems installing or running SKSE, have a look at Gopher's video guide:
-		http://www.youtube.com/watch?v=xTGnQIiNVqA
 
 ------------------------------------------------------------
 Problem: There's an error message telling me about a problem with some incompatible menu (SWF) file.
