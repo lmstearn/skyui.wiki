@@ -25,8 +25,7 @@ iMinMemoryPageSize=128
 iMaxMemoryPageSize=512
 iMaxAllocatedMemoryBytes=76800
 ```
-
-You may also have to reset these values in `SkyrimCustom.ini` if it exists, which will be in the same directory.
+You may also have to reset these values in `SkyrimCustom.ini`, if it exists, which is in the same directory.
 
 ## <a id="ERR_SWF_INVALID"></a> Error Code 5: Incompatible menu file...
 * You didn't uninstall an old version of SkyUI before upgrading to 3.0 or newer.
