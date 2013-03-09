@@ -5,8 +5,8 @@
 * [Error Code 5: Incompatible menu file...](#ERR_SWF_INVALID)
 * [Error Code 6: Menu file version mismatch...](#ERR_SWF_VERSION)
 
-#### <a id="ERR_SKSE_MISSING"></a> Script Initialization
-#### <a id="ERR_SKSE_VERSION_RT"></a> Script Initialization
+### <a id="ERR_SKSE_MISSING"></a> Script Initialization
+## <a id="ERR_SKSE_VERSION_RT"></a> Script Initialization
 #### <a id="ERR_SKSE_VERSION_SCPT"></a> Script Initialization
 #### <a id="ERR_INI_PAPYRUS"></a> Script Initialization
 #### <a id="ERR_SWF_INVALID"></a> Script Initialization
