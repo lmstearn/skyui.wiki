@@ -7,13 +7,20 @@
 
 ## <a id="ERR_SKSE_MISSING"></a> Error Code 1: The Skyrim Script Extender (SKSE) is not running...
 There are two things that can cause this:
-* You didn't install the Skyrim Script Extender (or you installed it incorrectly).
-  Get it from http://skse.silverlock.org/ and follow the included instructions.		
-* Everything was fine before, then Skyrim was patched to a new version and the message started appearing.
-  This is because each new patch also requires an update of SKSE.
-  So just you'll just have to wait until that is released, then get the new version and everything should be back to normal.
 
+### Error source #1
+You didn't install the Skyrim Script Extender (or you installed it incorrectly).
+#### Solution
+Get SKSE from http://skse.silverlock.org/ and follow the installation instructions included in the readme file.
 If you have problems installing or running SKSE, have a look at Gopher's video guide: http://www.youtube.com/watch?v=xTGnQIiNVqA
+
+### Error source #2
+Everything was fine before, then Skyrim was patched to a new version and the message started appearing. This is because each new patch also requires an update of SKSE.
+
+#### Solution
+You'll have to wait until an SKSE update is released, then install it.
+
+
 ## <a id="ERR_SKSE_VERSION_RT"></a> Error Code 2: SKSE is outdated...
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
