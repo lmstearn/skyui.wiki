@@ -17,6 +17,15 @@ If you have problems installing or running SKSE, have a look at Gopher's video g
 ## <a id="ERR_SKSE_VERSION_RT"></a> Error Code 2: SKSE is outdated...
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
+* This is caused by one, or more, of your Papyrus ini variables being out or range.
+* Open `Skyrim.ini` with notepad, which is found in `My Documents/My Games/Skyrim/` and rest the following values to the defaults
+```
+[Papyrus] 
+iMinMemoryPageSize=128
+iMaxMemoryPageSize=512
+iMaxAllocatedMemoryBytes=76800
+```
+
 ## <a id="ERR_SWF_INVALID"></a> Error Code 5: Incompatible menu file...
 * You didn't uninstall an old version of SkyUI before upgrading to 3.0 or newer.
   See the Uninstallation section and make sure you really removed everything, and then install the new version again.
@@ -26,5 +35,4 @@ If you have problems installing or running SKSE, have a look at Gopher's video g
 If you want another mod to be able to override certain menu files of SkyUI while keeping the rest,
 you can disable these warning messages individually in the SkyUI configuration menu ('Advanced' page).
 ## <a id="ERR_SWF_VERSION"></a> Error Code 6: Menu file version mismatch...
-
 
