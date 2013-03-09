@@ -6,7 +6,7 @@
 * [Error Code 6: Menu file version mismatch...](#ERR_SWF_VERSION)
 
 ## <a id="ERR_SKSE_MISSING"></a> Error Code 1: The Skyrim Script Extender (SKSE) is not running...
-#### Cause
+#### Problem
 You didn't install the Skyrim Script Extender (or you installed it incorrectly).
 #### Solution
 Get SKSE from http://skse.silverlock.org/ and follow the installation instructions included in the readme file.
@@ -14,15 +14,17 @@ Get SKSE from http://skse.silverlock.org/ and follow the installation instructio
 If you have problems installing or running SKSE, have a look at Gopher's video guide: http://www.youtube.com/watch?v=xTGnQIiNVqA
 
 ## <a id="ERR_SKSE_VERSION_RT"></a> Error Code 2: SKSE is outdated...
-#### Cause
+#### Problem
 The SKSE version you are using is too old. You may run into this error after upgrading SkyUI without upgrading SKSE as well.
 #### Solution
 Install the latest SKSE version as described in the previous solution.
 
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
-* This is caused by one, or more, of your Papyrus ini variables being out of range.
-* Open `Skyrim.ini` with notepad, which is found in `My Documents/My Games/Skyrim/` and reset the following values to their respective defaults
+#### Problem
+One, or more, of your Papyrus INI variables are set to invalid values. There are several tweaking guides and INI generators out there that propagate setting these to out-of-range values. As a result, SkyUI or other event-based mods can start behaving erratically.
+#### Solution
+Open `My Documents/My Games/Skyrim/Skyrim.ini` with a text editor and reset the following values to their respective defaults
 ```
 [Papyrus] 
 iMinMemoryPageSize=128
@@ -30,6 +32,8 @@ iMaxMemoryPageSize=512
 iMaxAllocatedMemoryBytes=76800
 ```
 You may also have to reset these values in `SkyrimCustom.ini`, if it exists, which is in the same directory.
+
+For details on the meaning of these settings, see http://www.creationkit.com/INI_Settings_(Papyrus)
 
 ## <a id="ERR_SWF_INVALID"></a> Error Code 5: Incompatible menu file...
 * You didn't uninstall an old version of SkyUI before upgrading to 3.0 or newer.
