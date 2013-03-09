@@ -59,6 +59,8 @@ Make sure you really removed all traces of older SkyUI versions, then install th
 
 Installing SkyUI with the Nexus Mod Manager can help you with that, because it will detect and list conflicting files from SkyUI 2.2 and 3.1-alpha.
 
+-------------
+
 #### Problem B
 There's another mod that overrides a particular menu file SkyUI is using as well.
 
@@ -66,6 +68,11 @@ There's another mod that overrides a particular menu file SkyUI is using as well
 You'll have to pick one of the two mods.
 
 If you want another mod to be able to override certain menu files of SkyUI while keeping the rest,
-you can disable these warning messages individually in the SkyUI configuration menu (_Advanced_ page).
+you can disable these warning messages individually in the SkyUI configuration menu (**Advanced** page).
 
 ## <a id="ERR_SWF_VERSION"></a> Error Code 6: Menu file version mismatch...
+#### Problem
+The versions of SkyUI scripts and interface files are not matching. This could happen if you manually extracted the SkyUI.bsa.
+
+#### Solution
+Remove any loose SkyUI files from your data folder.
