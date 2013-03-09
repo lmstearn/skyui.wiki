@@ -1,19 +1,16 @@
 * [Error Code 1: The Skyrim Script Extender (SKSE) is not running...](#ERR_SKSE_MISSING)
-* [Error Code 2: Your Skyrim Script Extender (SKSE) is outdated...](#ERR_SKSE_VERSION_RT)
-* [Error Code 3: Your Skyrim Script Extender (SKSE) scripts are outdated...](#ERR_SKSE_VERSION_SCPT)
+* [Error Code 2: SKSE is outdated...](#ERR_SKSE_VERSION_RT)
+* [Error Code 3: SKSE scripts are outdated...](#ERR_SKSE_VERSION_SCPT)
 * [Error Code 4: Your Papyrus INI settings are invalid...](#ERR_INI_PAPYRUS)
 * [Error Code 5: Incompatible menu file...](#ERR_SWF_INVALID)
 * [Error Code 6: Menu file version mismatch...](#ERR_SWF_VERSION)
 
-### <a id="ERR_SKSE_MISSING"></a> Script Initialization
-## <a id="ERR_SKSE_VERSION_RT"></a> Script Initialization
-#### <a id="ERR_SKSE_VERSION_SCPT"></a> Script Initialization
-#### <a id="ERR_INI_PAPYRUS"></a> Script Initialization
-#### <a id="ERR_SWF_INVALID"></a> Script Initialization
-#### <a id="ERR_SWF_VERSION"></a> Script Initialization
-
-
-#### OnConfigInit
+## <a id="ERR_SKSE_MISSING"></a> Error Code 1: The Skyrim Script Extender (SKSE) is not running...
+## <a id="ERR_SKSE_VERSION_RT"></a> Error Code 2: SKSE is outdated...
+## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
+## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
+## <a id="ERR_SWF_INVALID"></a> Error Code 5: Incompatible menu file...
+## <a id="ERR_SWF_VERSION"></a> Error Code 6: Menu file version mismatch...
 
 ------------------------------------------------------------
 Problem: There's an error message telling me about a problem with the Skyrim Script Extender (SKSE).
