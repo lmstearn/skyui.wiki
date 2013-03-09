@@ -6,12 +6,19 @@
 * [Error Code 6: Menu file version mismatch...](#ERR_SWF_VERSION)
 
 ## <a id="ERR_SKSE_MISSING"></a> Error Code 1: The Skyrim Script Extender (SKSE) is not running...
+#### Cause
 You didn't install the Skyrim Script Extender (or you installed it incorrectly).
 #### Solution
 Get SKSE from http://skse.silverlock.org/ and follow the installation instructions included in the readme file.
+
 If you have problems installing or running SKSE, have a look at Gopher's video guide: http://www.youtube.com/watch?v=xTGnQIiNVqA
 
 ## <a id="ERR_SKSE_VERSION_RT"></a> Error Code 2: SKSE is outdated...
+#### Cause
+The SKSE version you are using is too old. You may run into this error after upgrading SkyUI without upgrading SKSE as well.
+#### Solution
+Install the latest SKSE version as described in the previous solution.
+
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
 * This is caused by one, or more, of your Papyrus ini variables being out of range.
