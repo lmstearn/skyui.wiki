@@ -20,6 +20,17 @@ The SKSE version you are using is too old. You may run into this error after upg
 Install the latest SKSE version as described in the previous solution.
 
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
+#### Problem
+The SKSE installation consists of two steps: Installation of the binaries and the Papyrus scripts. Your Papyrus scripts are not matching the SKSE binaries. Either you forgot to install or update them, or an update of the Creation Kit overwrote the files with their originals.
+
+#### Solution
+Quoting the SKSE Readme:
+> 1. Copy the .dll and .exe files to your Skyrim directory. This is usually in your Program Files folder under Steam\SteamApps\common\skyrim\. If you see files named TESV and SkyrimLauncher, this is the correct folder. Do not copy these files to the Data folder as with a normal mod. The "src" folder is only useful for programmers, most users can ignore it.
+>
+> 2. Copy the .pex files in Data\Scripts\ into the Data\Scripts\ folder of your installation. The .pex files are needed by all users of SKSE. 
+
+Make sure you don't forget the second step.
+
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
 #### Problem
 One, or more, of your Papyrus INI variables are set to invalid values. There are several tweaking guides and INI generators out there that propagate setting these to out-of-range values. As a result, SkyUI or other event-based mods can start behaving erratically.
