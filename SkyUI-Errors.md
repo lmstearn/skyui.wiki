@@ -18,7 +18,7 @@ If you have problems installing or running SKSE, have a look at Gopher's video g
 ## <a id="ERR_SKSE_VERSION_SCPT"></a> Error Code 3: SKSE scripts are outdated...
 ## <a id="ERR_INI_PAPYRUS"></a> Error Code 4: Your Papyrus INI settings are invalid...
 * This is caused by one, or more, of your Papyrus ini variables being out or range.
-* Open `Skyrim.ini` with notepad, which is found in `My Documents/My Games/Skyrim/` and rest the following values to the defaults
+* Open `Skyrim.ini` with notepad, which is found in `My Documents/My Games/Skyrim/` and rest the following values to their respective defaults
 ```
 [Papyrus] 
 iMinMemoryPageSize=128
