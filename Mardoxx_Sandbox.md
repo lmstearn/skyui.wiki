@@ -99,3 +99,33 @@ Save the esp, add it to your mod list after SkyUI, launch `skse_loader.exe`, and
 
 <!-- URLs -->
 [SKSE]: http://skse.silverlock.org/ (Skyrim Script Extender)
+
+## Loose files
+```
+Data/Interface/bartermenu.swf
+Data/Interface/containermenu.swf
+Data/Interface/inventorymenu.swf
+Data/Interface/magicmenu.swf
+Data/Interface/skyui_cfg.txt
+Data/Interface/skyui_translate.txt
+
+Data/Scripts/SKI_ActiveEffectsWidget.pex
+Data/Scripts/SKI_ConfigBase.pex
+Data/Scripts/SKI_ConfigManager.pex
+Data/Scripts/SKI_Main.pex
+Data/Scripts/SKI_MeterWidget.pex
+Data/Scripts/SKI_PlayerLoadGameAlias.pex
+Data/Scripts/SKI_QuestBase.pex
+Data/Scripts/SKI_StatusWidget.pex
+Data/Scripts/SKI_WidgetBase.pex
+Data/Scripts/SKI_WidgetManager.pex
+
+Data/Scripts/Source/SKI_ConfigBase.psc
+Data/Scripts/Source/SKI_MeterWidget.psc
+Data/Scripts/Source/SKI_QuestBase.psc
+Data/Scripts/Source/SKI_StatusWidget.psc
+Data/Scripts/Source/SKI_WidgetBase.psc
+
+and the folder
+Data/Interface/skyui/
+```
