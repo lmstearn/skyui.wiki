@@ -22,6 +22,7 @@ Otherwise the loose scripts will take priority over the newer scripts in the Sky
 * [API Reference](wiki/MCM-API-Reference)
 * [Examples](wiki/MCM-Examples)
 * [Frequently Asked Questions](wiki/MCM-FAQ)
+* State Options (TODO)
 
 ### HUD Widget Framework Documentation
 TODO
