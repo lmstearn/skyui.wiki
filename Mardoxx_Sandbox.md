@@ -100,6 +100,9 @@ Save the esp, add it to your mod list after SkyUI, launch `skse_loader.exe`, and
 <!-- URLs -->
 [SKSE]: http://skse.silverlock.org/ (Skyrim Script Extender)
 
+## Papyrus ini
+http://forums.bethsoft.com/topic/1435074-multithreaded-cpu-ini-tweaks-that-actually-work/page__view__findpost__p__22050362
+
 ## Loose files
 ```
 Data/Interface/bartermenu.swf
