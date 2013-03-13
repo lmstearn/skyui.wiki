@@ -68,7 +68,7 @@ There's another mod that overrides a particular menu file SkyUI is using as well
 You'll have to pick one of the two mods.
 
 If you want another mod to be able to override certain menu files of SkyUI while keeping the rest,
-you can disable these warning messages individually in the SkyUI configuration menu (**Advanced** page).
+you can disable these warning messages individually in the SkyUI configuration menu ( **Advanced** page).
 
 ## <a id="ERR_SWF_VERSION"></a> Error Code 6: Menu file version mismatch...
 #### Problem
