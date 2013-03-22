@@ -258,70 +258,80 @@ It's up to you to react to any conflicts by checking `conflictControl` and `conf
 #### <a id="OnHighlightST"></a> `OnHighlightST()`
 Called when highlighting a state option.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnDefaultST"></a> `OnDefaultST()`
 Called when resetting a state option to its default value.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnSelectST"></a> `OnSelectST()`
 Called when a non-interactive state option has been selected.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnSliderOpenST"></a> `OnSliderOpenST()`
 Called when a slider state option has been selected.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnSliderAcceptST"></a> `OnSliderAcceptST()`
 Called when a new slider state value has been accepted.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnMenuOpenST"></a> `OnMenuOpenST()`
 Called when a menu state option has been selected.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnMenuAcceptST"></a> `OnMenuAcceptST()`
 Called when a menu entry has been accepted for this state option.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnColorOpenST"></a> `OnColorOpenST()`
 Called when a color state option has been selected.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnColorAcceptST"></a> `OnColorAcceptST()`
 Called when a new color has been accepted for this state option.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 ***
 
 #### <a id="OnKeyMapChangeST"></a> `OnKeyMapChangeST()`
 Called when a key has been remapped for this state option.
 
-##### Added in version 2.0.
+##### Since:
+2.0
 
 
 ## Functions
