@@ -69,6 +69,11 @@
 ###### <a id="ColorFunctions"></a>
 * [SetColorDialogStartColor](#SetColorDialogStartColor), [SetColorDialogDefaultColor](#SetColorDialogDefaultColor)
 
+###### <a id="StateOptionFunctions"></a>
+* [AddTextOptionST](#AddTextOptionST), [AddToggleOptionST](#AddToggleOptionST), [AddSliderOptionST](#AddSliderOptionST), [AddMenuOptionST](#AddMenuOptionST), [AddColorOptionST](#AddColorOptionST), [AddKeyMapOptionST](#AddKeyMapOptionST)
+* [SetTextOptionValueST](#SetTextOptionValueST), [SetToggleOptionValueST](#SetToggleOptionValueST), [SetSliderOptionValueST](#SetSliderOptionValueST),
+[SetMenuOptionValueST](#SetMenuOptionValueST), [SetColorOptionValueST](#SetColorOptionValueST), [SetKeyMapOptionValueST](#SetKeyMapOptionValueST)
+
 ## Properties
 #### <a id="ModName"></a> `string ModName`
 The name of your mod as it appears in the list on the left side of the control panel.
