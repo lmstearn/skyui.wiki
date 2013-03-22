@@ -71,6 +71,7 @@
 
 ###### <a id="StateOptionFunctions"></a>
 * [AddTextOptionST](#AddTextOptionST), [AddToggleOptionST](#AddToggleOptionST), [AddSliderOptionST](#AddSliderOptionST), [AddMenuOptionST](#AddMenuOptionST), [AddColorOptionST](#AddColorOptionST), [AddKeyMapOptionST](#AddKeyMapOptionST)
+* [SetOptionFlagsST](#SetOptionFlagsST)
 * [SetTextOptionValueST](#SetTextOptionValueST), [SetToggleOptionValueST](#SetToggleOptionValueST), [SetSliderOptionValueST](#SetSliderOptionValueST),
 [SetMenuOptionValueST](#SetMenuOptionValueST), [SetColorOptionValueST](#SetColorOptionValueST), [SetKeyMapOptionValueST](#SetKeyMapOptionValueST)
 
