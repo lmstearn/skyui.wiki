@@ -1,4 +1,4 @@
-### Version 1.0
+### Version 2.0
 
 ## Overview
 
@@ -24,6 +24,14 @@
 * [OnOptionMenuOpen](#OnOptionMenuOpen), [OnOptionMenuAccept](#OnOptionMenuAccept)
 * [OnOptionColorOpen](#OnOptionColorOpen), [OnOptionColorAccept](#OnOptionColorAccept)
 * [OnOptionKeyMapChange](#OnOptionKeyMapChange)
+
+###### <a id="StateOptionEvents"></a>
+* [OnHighlightST](#OnHighlightST), [OnDefaultST](#OnDefaultST)
+* [OnSelectST](#OnSelectST)
+* [OnSliderOpenST](#OnSliderOpenST), [OnSliderAcceptST](#OnSliderAcceptST)
+* [OnMenuOpenST](#OnMenuOpenST), [OnMenuAcceptST](#OnMenuAcceptST)
+* [OnColorOpenST](#OnColorOpenST), [OnColorAcceptST](#OnColorAcceptST)
+* [OnKeyMapChangeST](#OnKeyMapChangeST)
 
 #### Functions
 
