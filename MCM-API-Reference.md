@@ -26,7 +26,8 @@
 * [OnOptionKeyMapChange](#OnOptionKeyMapChange)
 
 ###### <a id="StateOptionEvents"></a>
-* [OnHighlightST](#OnHighlightST), [OnDefaultST](#OnDefaultST)
+* [OnHighlightST](#OnHighlightST)
+* [OnDefaultST](#OnDefaultST)
 * [OnSelectST](#OnSelectST)
 * [OnSliderOpenST](#OnSliderOpenST), [OnSliderAcceptST](#OnSliderAcceptST)
 * [OnMenuOpenST](#OnMenuOpenST), [OnMenuAcceptST](#OnMenuAcceptST)
