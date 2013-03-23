@@ -1,5 +1,3 @@
-### Version 1.0
-
 This guide covers several topics that were not yet covered in the [Quickstart guide](MCM-Quickstart).  
 For details on the referenced functions, see the [API Reference](MCM-API-Reference).
 
