@@ -108,7 +108,9 @@ http://forums.bethsoft.com/topic/1435074-multithreaded-cpu-ini-tweaks-that-actua
 Data/Interface/bartermenu.swf
 Data/Interface/containermenu.swf
 Data/Interface/inventorymenu.swf
+Data/Interface/map.swf
 Data/Interface/magicmenu.swf
+Data/Interface/quest_journal.swf
 Data/Interface/skyui_cfg.txt
 Data/Interface/skyui_translate.txt
 
