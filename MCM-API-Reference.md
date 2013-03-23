@@ -767,3 +767,98 @@ Forces [OnPageReset](#OnPageReset) to be executed again after the current event 
 
 ##### Context:
 [OnOptionSelect](#OnOptionSelect), [OnOptionSliderAccept](#OnOptionSliderAccept), [OnOptionMenuAccept](#OnOptionMenuAccept), [OnOptionColorAccept](#OnOptionColorAccept), [OnOptionKeyMapChange](#OnOptionKeyMapChange), [OnOptionDefault](#OnOptionDefault)
+
+***
+
+#### <a id="AddTextOptionST"></a> `AddTextOptionST(string stateName, string text, string value, int flags = 0)`
+Adds a generic text/value state option.
+
+##### Parameters:
+* stateName - The state option name.
+* text - The option text.  
+* value - The option value.  
+* flags (optional) - See [SetOptionFlags](#SetOptionFlags).
+
+##### Context:
+[OnPageReset](#OnPageReset)
+
+***
+
+#### <a id="AddToggleOptionST"></a> `int AddToggleOptionST(string stateName, string text, bool checked, int flags = 0)`
+Adds a check box state option that can be toggled on and off.
+
+##### Parameters:
+* stateName - The state option name.
+* text - The option text.  
+* checked - The initial state of the check box.  
+* flags (optional) - See [SetOptionFlags](#SetOptionFlags).
+
+##### Context:
+[OnPageReset](#OnPageReset)
+
+***
+
+#### <a id="AddSliderOptionST"></a> `AddSliderOptionST(string stateName, string text, float value, string formatString = "{0}", int flags = 0)`
+Adds a state option that opens a slider dialog when selected.  
+
+##### Parameters:
+* stateName - The state option name.
+* text - The option text.  
+* value - The initial value of the slider.
+* formatString (optional) - If a non-empty format string is passed, it will be used to format the value instead of just displaying a raw number. `{N}` in the format string is substited for the value rounded to N decimal places.
+* flags (optional) - See [SetOptionFlags](#SetOptionFlags).
+
+Additional slider parameters are set in [OnOptionSliderOpen](#OnOptionSliderOpen) when the slider is opened.
+
+##### Examples:
+* `AddSliderOption("Frequency", 1.234, "Every {2} hours")` => "Every 1.23 hours"
+* `AddSliderOption("Rounded", 1.234, "{0}")` => "1"
+
+##### Context:
+[OnPageReset](#OnPageReset)
+
+***
+
+#### <a id="AddMenuOptionST"></a> `AddMenuOptionST(string stateName, string text, string value, int flags = 0)`
+Adds a state option that opens a menu dialog when selected.  
+
+##### Parameters:
+* stateName - The state option name.
+* text - The option text.  
+* value - The initial displayed option value.
+* flags (optional) - See [SetOptionFlags](#SetOptionFlags).
+
+The menu parameters are set in [OnOptionMenuOpen](#OnOptionMenuOpen) when the dialog is opened.
+
+##### Context:
+[OnPageReset](#OnPageReset)
+
+***
+
+#### <a id="AddColorOptionST"></a> `AddColorOptionST(string stateName, string text, int color, int flags = 0)`
+Adds a state option that opens a color swatch dialog when selected.  
+
+##### Parameters:
+* stateName - The state option name.
+* text - The option text.  
+* color - The initial color value (0xRRGGBB).
+* flags (optional) - See [SetOptionFlags](#SetOptionFlags).
+
+The color swatch parameters are set in [OnOptionColorOpen](#OnOptionColorOpen) when the dialog is opened.
+
+##### Context:
+[OnPageReset](#OnPageReset)
+
+***
+
+#### <a id="AddKeyMapOptionST"></a> `AddKeyMapOptionST(string stateName, string text, int keyCode, int flags = 0)`
+Adds a key mapping state option.
+
+##### Parameters:
+* stateName - The state option name.
+* text - The option text.  
+* keyCode - The initial [SKSE keycode](http://www.creationkit.com/Input_Script#DXScanCodes). Will be shown as an image depicting the button.
+* flags (optional) - See [SetOptionFlags](#SetOptionFlags).
+
+##### Context:
+[OnPageReset](#OnPageReset)
