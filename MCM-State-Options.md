@@ -50,5 +50,48 @@ While this clearly works, there are several issues with this approach:
 * You might also argue that as the number of option grows, it has to execute a lot of unnecessary checks, though performance is not the primary concern here.
 * Changes are rarely limited to a single location in the script, which makes it easier to introduce bugs and harder to find them later.
 
+State options resolve these issues, because they allow to encapsulate the code responsible for an option in a single state:
+```
+event OnPageReset(string page)
+	AddToggleOptionST("OPTION_A", "A", true)
+	AddToggleOptionST("OPTION_B", "B", true)
+	...
+	AddToggleOptionST("OPTION_Z", "Z", true)
+endEvent
 
+state OPTION_A
+	event OnSelectST()
+	endEvent
+
+	event OnDefaultST()
+	endEvent
+
+	event OnHighlightST()
+	endEvent
+endState
+
+state OPTION_B
+	event OnSelectST()
+	endEvent
+
+	event OnDefaultST()
+	endEvent
+
+	event OnHighlightST()
+	endEvent
+endState
+
+...
+
+state OPTION_Z
+	event OnSelectST()
+	endEvent
+
+	event OnDefaultST()
+	endEvent
+
+	event OnHighlightST()
+	endEvent
+endState
+```
 
