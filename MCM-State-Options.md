@@ -114,7 +114,10 @@ These functions and events are now replaced by their state option equivalents (n
 * (2) Multiple `OnSelectST` handlers in their respective states replace `OnOptionSelect`. The same happens for other option ID based events.
 * (3) `Set*OptionValueST` replaces `Set*OptionValue(int option, ...)`, `SetOptionFlagsST` replaces `SetOptionFlags(int option, ...)`.
 
+Any non-option specific events remain the same, i.e. `OnPageReset` or `OnConfigInit`. Note that you can use both state options and regular options in the same, but it's not recommended.
+
 ## Example
+Here's an example, showing the state option usage for all possible option types:
 ```
 ; State variables
 bool toggleVal = false
