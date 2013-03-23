@@ -870,3 +870,102 @@ Adds a key mapping state option.
 [OnPageReset](#OnPageReset)
 
 ##### Since version 2.0.
+
+***
+
+#### <a id="SetOptionFlagsST"></a> `SetOptionFlagsST(int flags, bool noUpdate = false, string stateName = "")`
+Sets the option flags of a state option.
+
+##### Parameters:
+* option - The option ID.
+* flags - The new option flags. See [SetOptionFlags](#SetOptionFlags).
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnSelectST](#OnSelectST), [OnSliderAcceptST](#OnSliderAcceptST), [OnMenuAcceptST](#OnMenuAcceptST), [OnColorAcceptST](#OnColorAcceptST), [OnKeyMapChangeST](#OnKeyMapChangeST), [OnDefaultST](#OnDefaultST)
+
+***
+
+#### <a id="SetTextOptionValueST"></a> `SetTextOptionValueST(string value, bool noUpdate = false, string stateName = "")`
+
+##### Parameters:
+* value - The new option value.
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnSelectST](#OnSelectST), [OnDefaultST](#OnDefaultST)
+
+##### Since version 2.0.
+
+***
+
+#### <a id="SetToggleOptionValueST"></a> `SetToggleOptionValueST(bool checked, bool noUpdate = false, string stateName = "")`
+
+##### Parameters:
+* checked - The new check box state.
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnSelectST](#OnSelectST), [OnDefaultST](#OnDefaultST)
+
+##### Since version 2.0.
+
+***
+
+#### <a id="SetSliderOptionValueST"></a> `SetSliderOptionValueST(float value, string formatString = "{0}", bool noUpdate = false, string stateName = "")`
+
+##### Parameters:
+* value - The new option value.
+* formatString (optional) - The new format string.
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnSliderAcceptST](#OnSliderAcceptST), [OnDefaultST](#OnDefaultST)
+
+##### Since version 2.0.
+
+***
+
+#### <a id="SetMenuOptionValueST"></a> `SetMenuOptionValueST(string value, bool noUpdate = false, string stateName = "")`
+
+##### Parameters:
+* value - The new option value.
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnMenuAcceptST](#OnMenuAcceptST), [OnDefaultST](#OnDefaultST)
+
+##### Since version 2.0.
+
+***
+
+#### <a id="SetColorOptionValueST"></a> `SetColorOptionValueST(int color, bool noUpdate = false, string stateName = "")`
+
+##### Parameters:
+* color - The new color (0xRRGGBB).
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnColorAcceptST](#OnColorAcceptST), [OnDefaultST](#OnDefaultST)
+
+##### Since version 2.0.
+
+***
+
+#### <a id="SetKeyMapOptionValueST"></a> `SetKeyMapOptionValueST(int keyCode, bool noUpdate = false, string stateName = "")`
+
+##### Parameters:
+* keyCode - The new keycode.
+* noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
+* stateName (optional) - Name of the state option. Default is the current state option.
+
+##### Context:
+[OnKeyMapChangeST](#OnKeyMapChangeST), [OnDefaultST](#OnDefaultST)
+
+##### Since version 2.0.
