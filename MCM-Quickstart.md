@@ -1,5 +1,3 @@
-### Version 1.0
-
 ## Introduction
 The Mod Configuration Menu (MCM) originally is a general-purpose control panel for Fallout: New Vegas created by Pelinor. We took up the task to port the concept to Skyrim and implemented it as the SkyUI control panel.
 
