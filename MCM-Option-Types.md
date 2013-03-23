@@ -1,4 +1,4 @@
-### Version 1.0
+### Version 2.0
 ## Introduction
 This guide introduces all available option types and explains how to use them.
 
