@@ -877,7 +877,6 @@ Adds a key mapping state option.
 Sets the option flags of a state option.
 
 ##### Parameters:
-* option - The option ID.
 * flags - The new option flags. See [SetOptionFlags](#SetOptionFlags).
 * noUpdate (optional) - If true, the option display is not immediately updated, so several setter calls can be grouped together.
 * stateName (optional) - Name of the state option. Default is the current state option.
