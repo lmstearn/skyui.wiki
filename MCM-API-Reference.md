@@ -786,7 +786,7 @@ Adds a generic text/value state option.
 
 ***
 
-#### <a id="AddToggleOptionST"></a> `int AddToggleOptionST(string stateName, string text, bool checked, int flags = 0)`
+#### <a id="AddToggleOptionST"></a> `AddToggleOptionST(string stateName, string text, bool checked, int flags = 0)`
 Adds a check box state option that can be toggled on and off.
 
 ##### Parameters:
