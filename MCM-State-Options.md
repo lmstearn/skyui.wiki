@@ -100,7 +100,7 @@ state OPTION_Z
 endState
 ```
 
-Let's look at the most obvious changes:
+Let's have a look at the most obvious changes:
 * There's no more need for option IDs to be stored in variables. Instead, options are now uniquely named by the state, which contains their handlers.
 * There are separate small handlers like `OnSelect` or `OnDefault` for each option, instead of a single big one to handle all possible `OnSelect` events based on the passed option ID etc.
 
@@ -113,3 +113,162 @@ These functions and events are now replaced by their state option equivalents (n
 * (1) `Add*OptionST(string stateName, ...)` replaces `Add*Option`.
 * (2) Multiple `OnSelectST` handlers in their respective states replace `OnOptionSelect`. The same happens for other option ID based events.
 * (3) `Set*OptionValueST` replaces `Set*OptionValue(int option, ...)`, `SetOptionFlagsST` replaces `SetOptionFlags(int option, ...)`.
+
+## Example
+
+
+
+; State variables
+bool toggleVal = false
+string textVal = "NOT PRESSED"
+int sliderVal = 50
+int menuIdx = 0
+int colorVal = 0xFFFFFF
+int keyCode = 10
+
+; ...
+
+event OnPageReset(string page)
+	; Those two don't need *ST variants, because they never returned option IDs anyway
+	AddHeaderOption("Options")
+	AddEmptyOption()
+
+	AddToggleOptionST("MY_TOGGLE", "Toggle option", toggleVal)
+	AddTextOptionST("MY_TEXT", "Text option", textVal)
+	AddSliderOptionST("MY_SLIDER", "Slider option", sliderVal)
+	AddMenuOptionST("MY_MENU", "Menu option", menuEntries[menuIdx])
+	AddColorOptionST("MY_COLOR", "Color option", colorVal)
+	AddKeyMapOptionST("MY_KEYMAP", "Keymap option", keyCode)
+
+	AddEmptyOption()
+
+	AddTextOptionST("KILL_SWITCH", "DO NOT PRESS THIS BUTTON", "")
+endEvent
+
+state MY_TOGGLE ; TOGGLE
+	event OnSelectST()
+		toggleVal = !toggleVal
+		SetToggleOptionValueST(toggleVal)
+	endEvent
+
+	event OnDefaultST()
+		toggleVal = false
+		SetToggleOptionValueST(toggleVal)
+	endEvent
+
+	event OnHighlightST()
+		SetInfoText("A toggle option")
+	endEvent
+endState
+
+state MY_TEXT ; TEXT
+	event OnSelectST()
+		textVal = "PRESSED"
+		SetTextOptionValueST(textVal)
+	endEvent
+
+	event OnDefaultST()
+		textVal = "NOT PRESSED"
+		SetTextOptionValueST(textVal)
+	endEvent
+
+	event OnHighlightST()
+		SetInfoText("A text option")
+	endEvent
+endState
+
+state MY_SLIDER ; SLIDER
+	event OnSliderOpenST()
+		SetSliderDialogStartValue(sliderVal)
+		SetSliderDialogDefaultValue(50)
+		SetSliderDialogRange(0, 100)
+		SetSliderDialogInterval(1)
+	endEvent
+
+	event OnSliderAcceptST(float value)
+		sliderVal = value as int
+		SetSliderOptionValueST(sliderVal )
+	endEvent
+
+	event OnDefaultST()
+		sliderVal = 50
+		SetSliderOptionValueST(sliderVal )
+	endEvent
+
+	event OnHighlightST()
+		SetInfoText("A slider option")
+	endEvent
+endState
+
+state MY_MENU ; MENU
+	event OnMenuOpenST()
+		SetMenuDialogStartIndex(menuIdx)
+		SetMenuDialogDefaultIndex(0)
+		SetMenuDialogOptions(menuEntries)
+	endEvent
+
+	event OnMenuAcceptST(int index)
+		menuIdx = index
+		SetMenuOptionValueST(menuEntries[menuIdx])
+	endEvent
+
+	event OnDefaultST()
+		menuIdx = 0
+		SetMenuOptionValueST(menuEntries[menuIdx])
+	endEvent
+
+	event OnHighlightST()
+		SetInfoText("A menu option")
+	endEvent
+endState
+
+state MY_COLOR ; COLOR
+	event OnColorOpenST()
+		SetColorDialogStartColor(colorVal)
+		SetColorDialogDefaultColor(0xFFFFFF)
+	endEvent
+
+	event OnColorAcceptST(int color)
+		colorVal = index
+		SetColorOptionValueST(colorVal)
+	endEvent
+
+	event OnDefaultST()
+		colorVal = 0xFFFFFF
+		SetColorOptionValueST(colorVal)
+	endEvent
+
+	event OnHighlightST()
+		SetInfoText("A color option")
+	endEvent
+endState
+
+state MY_KEYMAP ; KEYMAP
+	event OnKeyMapChangeST(int newKeyCode, string conflictControl, string conflictName)
+		keyCode = newKeyCode
+		SetKeyMapOptionValueST(keyCode)
+	endEvent
+
+	event OnDefaultST()
+		keyCode = 10
+		SetKeyMapOptionValueST(keyCode)
+	endEvent
+
+	event OnHighlightST()
+		SetInfoText("A keymap option")
+	endEvent
+endState
+
+state KILL_SWITCH ; TEXT
+	event OnSelectST()
+		SetTextOptionValueST("why...?", true, "MY_TEXT")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "MY_TEXT")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "MY_TOGGLE")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "MY_SLIDER")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "MY_MENU")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "MY_COLOR")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "MY_KEYMAP")
+		SetOptionFlagsST(OPTION_FLAG_DISABLED, true, "KILL_SWITCH")
+		SetTextOptionValueST("BOOM")
+	endEvent
+endState
