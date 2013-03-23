@@ -58,7 +58,7 @@ While this clearly works, there are several issues with this approach:
 
 With state options, we resolve these issues, because they allow to encapsulate the code responsible for an option in a single state.
 
-## Example
+## Using State Options
 Based on the earlier example, this is how the state option approach looks like:
 ```
 event OnPageReset(string page)
@@ -104,10 +104,12 @@ Let's look at the most obvious changes:
 * There's no more need for option IDs to be stored in variables. Instead, options are now uniquely named by the state, which contains their handlers.
 * There are separate small handlers like `OnSelect` or `OnDefault` for each option, instead of a single big one to handle all possible `OnSelect` events based on the passed option ID etc.
 
-To understand how that fits in with the old API, we let's summarize how options were managed previously:
-1. They were added with the `Add*Option` functions in `OnPageReset`.
-2. Option-specific events were handled in `event OnOption*(int option, ...)`.
-3. `Set*OptionValue(int option, ...)` and `Set*OptionFlags(int option, ...)`
+To understand how that fits in with the old API, let's summarize how options were managed previously:
+* (1) They were added with the `Add*Option` functions in `OnPageReset`.
+* (2) Option-specific events were handled in `event OnOption*(int option, ...)`.
+* (3) `Set*OptionValue(int option, ...)` and `SetOptionFlags(int option, ...)` were used to change option data later.
 
-
-
+These functions and events are now replaced by their state option equivalents (note the ST suffix):
+* (1) `Add*OptionST(string stateName, ...)` replaces `Add*Option`.
+* (2) Multiple `OnSelectST` handlers in their respective states replace `OnOptionSelect`. The same happens for other option ID based events.
+* (3) `Set*OptionValueST` replaces `Set*OptionValue(int option, ...)`, `SetOptionFlagsST` replaces `SetOptionFlags(int option, ...)`.
