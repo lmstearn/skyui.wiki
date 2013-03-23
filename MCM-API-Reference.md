@@ -782,6 +782,8 @@ Adds a generic text/value state option.
 ##### Context:
 [OnPageReset](#OnPageReset)
 
+##### Since version 2.0.
+
 ***
 
 #### <a id="AddToggleOptionST"></a> `int AddToggleOptionST(string stateName, string text, bool checked, int flags = 0)`
@@ -795,6 +797,8 @@ Adds a check box state option that can be toggled on and off.
 
 ##### Context:
 [OnPageReset](#OnPageReset)
+
+##### Since version 2.0.
 
 ***
 
@@ -813,6 +817,8 @@ Additional slider parameters are set in [OnOptionSliderOpen](#OnOptionSliderOpen
 ##### Context:
 [OnPageReset](#OnPageReset)
 
+##### Since version 2.0.
+
 ***
 
 #### <a id="AddMenuOptionST"></a> `AddMenuOptionST(string stateName, string text, string value, int flags = 0)`
@@ -828,6 +834,8 @@ The menu parameters are set in [OnOptionMenuOpen](#OnOptionMenuOpen) when the di
 
 ##### Context:
 [OnPageReset](#OnPageReset)
+
+##### Since version 2.0.
 
 ***
 
@@ -845,6 +853,8 @@ The color swatch parameters are set in [OnOptionColorOpen](#OnOptionColorOpen) w
 ##### Context:
 [OnPageReset](#OnPageReset)
 
+##### Since version 2.0.
+
 ***
 
 #### <a id="AddKeyMapOptionST"></a> `AddKeyMapOptionST(string stateName, string text, int keyCode, int flags = 0)`
@@ -858,3 +868,5 @@ Adds a key mapping state option.
 
 ##### Context:
 [OnPageReset](#OnPageReset)
+
+##### Since version 2.0.
