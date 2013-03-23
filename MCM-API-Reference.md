@@ -810,10 +810,6 @@ Adds a state option that opens a slider dialog when selected.
 
 Additional slider parameters are set in [OnOptionSliderOpen](#OnOptionSliderOpen) when the slider is opened.
 
-##### Examples:
-* `AddSliderOption("Frequency", 1.234, "Every {2} hours")` => "Every 1.23 hours"
-* `AddSliderOption("Rounded", 1.234, "{0}")` => "1"
-
 ##### Context:
 [OnPageReset](#OnPageReset)
 
