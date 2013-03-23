@@ -274,3 +274,5 @@ state KILL_SWITCH ; TEXT
 	endEvent
 endState
 ```
+
+For a full script utilizing state options, have a look at [the current SKI_ConfigMenu](https://github.com/schlangster/skyui/wiki/MCM-Examples).
