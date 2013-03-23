@@ -1,5 +1,5 @@
 ## Introduction
-State options have been added in MCM 2.0 to provide a better method of organizing the event handler code.
+State options have been added in MCM 2.0 as a better method for organizing option event handler code.
 
 However, due to the fact that mod authors are already used to the classic API, or made huge menus that would take a long time to convert, state options will not replace the default API. But if you are interested in writing better code, or if you're facing scalability issues, consider using them.
 
