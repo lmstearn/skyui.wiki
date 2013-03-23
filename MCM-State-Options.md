@@ -115,9 +115,7 @@ These functions and events are now replaced by their state option equivalents (n
 * (3) `Set*OptionValueST` replaces `Set*OptionValue(int option, ...)`, `SetOptionFlagsST` replaces `SetOptionFlags(int option, ...)`.
 
 ## Example
-
-
-
+```
 ; State variables
 bool toggleVal = false
 string textVal = "NOT PRESSED"
@@ -272,3 +270,4 @@ state KILL_SWITCH ; TEXT
 		SetTextOptionValueST("BOOM")
 	endEvent
 endState
+```
