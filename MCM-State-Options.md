@@ -21,26 +21,32 @@ event OnPageReset(string page)
 endEvent
 
 event OnOptionSelect(int option)
-	if (option == aOID)	; ... handle A
-	elseIf (option == bOID)	; ... handle B
+	if (option == aOID)
+		SetTextOptionValue(aOID, false)
+	elseIf (option == bOID)
 	...
-	elseIf (option == zOID)	; ... handle Z
+	elseIf (option == zOID)
+		SetTextOptionValue(zOID, false)
 	endIf
 endEvent
 
 event OnOptionDefault(int option)
-	if (option == aOID)	; ... handle A
-	elseIf (option == bOID)	; ... handle B
+	if (option == aOID)
+		SetTextOptionValue(aOID, true)
+	elseIf (option == bOID)
 	...
-	elseIf (option == zOID)	; ... handle Z
+	elseIf (option == zOID)
+		SetTextOptionValue(zOID, false)
 	endIf
 endEvent
 
 event OnOptionHighlight(int option)
-	if (option == aOID)	; ... handle A
-	elseIf (option == bOID)	; ... handle B
+	if (option == aOID)
+		SetInfoText("Option A bla")
+	elseIf (option == bOID)
 	...
-	elseIf (option == zOID)	; ... handle Z
+	elseIf (option == zOID)
+		SetInfoText("Option Z bla")
 	endIf
 endEvent
 ```
@@ -50,7 +56,10 @@ While this clearly works, there are several issues with this approach:
 * You might also argue that as the number of option grows, it has to execute a lot of unnecessary checks, though performance is not the primary concern here.
 * Changes are rarely limited to a single location in the script, which makes it easier to introduce bugs and harder to find them later.
 
-State options resolve these issues, because they allow to encapsulate the code responsible for an option in a single state:
+With state options, we resolve these issues, because they allow to encapsulate the code responsible for an option in a single state.
+
+## Example
+Based on the earlier example, this is how the state option approach looks like:
 ```
 event OnPageReset(string page)
 	AddToggleOptionST("OPTION_A", "A", true)
@@ -61,37 +70,44 @@ endEvent
 
 state OPTION_A
 	event OnSelectST()
+		SetTextOptionValueST(true)
 	endEvent
 
 	event OnDefaultST()
+		SetTextOptionValueST(false)
 	endEvent
 
 	event OnHighlightST()
+		SetInfoText("Option A bla")
 	endEvent
 endState
 
 state OPTION_B
-	event OnSelectST()
-	endEvent
-
-	event OnDefaultST()
-	endEvent
-
-	event OnHighlightST()
-	endEvent
-endState
-
 ...
 
 state OPTION_Z
 	event OnSelectST()
+		SetTextOptionValueST(true)
 	endEvent
 
 	event OnDefaultST()
+		SetTextOptionValueST(false)
 	endEvent
 
 	event OnHighlightST()
+		SetInfoText("Option Z bla")
 	endEvent
 endState
 ```
+
+Let's look at the most obvious changes:
+* There's no more need for option IDs to be stored in variables. Instead, options are now uniquely named by the state, which contains their handlers.
+* There are separate small handlers like `OnSelect` or `OnDefault` for each option, instead of a single big one to handle all possible `OnSelect` events based on the passed option ID etc.
+
+To understand how that fits in with the old API, we let's summarize how options were managed previously:
+1. They were added with the `Add*Option` functions in `OnPageReset`.
+2. Option-specific events were handled in `event OnOption*(int option, ...)`.
+3. `Set*OptionValue(int option, ...)` and `Set*OptionFlags(int option, ...)`
+
+
 
