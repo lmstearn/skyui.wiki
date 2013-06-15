@@ -637,6 +637,8 @@ Sets the option flags.
 Accepted flags are
 * `OPTION_FLAG_NONE`, to clear the flags;
 * `OPTION_FLAG_DISABLED`, to grey out and disable the option.
+* `OPTION_FLAG_HIDDEN`, to hide an option. It'll behave like an empty option.
+* `OPTION_FLAG_WITH_UNMAP`, to enable the unmap button for keymap options.
 
 ##### Parameters:
 * option - The option ID.
