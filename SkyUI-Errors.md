@@ -50,7 +50,14 @@ For details on the meaning of these settings, see http://www.creationkit.com/INI
 
 Also, in case you think you know better: You don't. See [these recommendations from a developer who implemented Papyrus](http://forums.bethsoft.com/topic/1435074-multithreaded-cpu-ini-tweaks-that-actually-work/page__view__findpost__p__22050362).
 
-_Note_: If you're getting this error even though your Papyrus INI settings are correct, re-install SKSE. It's possible that some of your SKSE scripts have been overwritten, which may cause INI value test to fail.
+_Note 1_: If you're getting this error even though your Papyrus INI settings are correct, re-install SKSE. It's possible that some of your SKSE scripts have been overwritten, which may cause INI value test to fail.
+
+_Note 2_: If you're getting this error even though SKSE is installed correctly, verify the following INI setting:
+```
+[Archive]
+bInvalidateOlderFiles=1
+```
+A value of 0 will cause SKSE to stop working and will make the INI value tests fail. 
 
 ## <a id="ERR_SWF_INVALID"></a> Error Code 5: Incompatible menu file...
 
