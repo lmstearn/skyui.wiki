@@ -5,6 +5,8 @@ This guide will give you a quick overview of all necessary steps to add your own
 
 For the rest of this guide, we assume that you're familiar with the Creation Kit and Papyrus. If that's not the case, you should probably head over to the [Creation Kit wiki](http://www.creationkit.com) and do some reading there first.
 
+In case you were linked to this page directly from somewhere else, you might also want to have a look at the overview first, which lists all articles in this wiki and links the required files: https://github.com/schlangster/skyui/wiki/
+
 ## Creating a new Config Menu
 A config menu is controlled by a Papyrus script. If you want a global script that's not attached to any particular actor or object in the game world, the common method is to use a quest script. Such a quest script has to be attached to an actual quest that has the sole purpose of binding the script. It doesn't do anything quests would normally do.
 
