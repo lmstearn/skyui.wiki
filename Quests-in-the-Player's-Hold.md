@@ -1,6 +1,6 @@
 ## Aim
 
-To implement a "localised" aspect to the Skyui mod with an ultimate view of optimising Skyrim questpaths weghted by a travel _impost factor.
+To implement a "localised" aspect to the Skyui mod with an ultimate view of optimising Skyrim questpaths weighted by a travel _impost factor.
 
 ## Current Status
 Not functioning. The playerPosition array in Questspage can be defined in mapmenu as a public static var, however the variable only has a 0 value in mapmenu which is not even accessible to questspage.
