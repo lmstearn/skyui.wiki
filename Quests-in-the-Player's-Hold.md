@@ -7,8 +7,8 @@ Not functioning. The playerPosition array in Questspage can be defined in mapmen
 Same result applies if Map.MapMenu.playerPosition, MapMenu.Map.playerPosition or even Map.MapMenu.Map.playerPosition.
 A class was setup for it in Shared: coords, which has similar problems.
 Even things like
-				playerPosition [0] = markerName._x;
-				playerPosition [1] = markerName._y;
+    playerPosition [0] = markerName._x;
+    playerPosition [1] = markerName._y;
 bomb out as markerName._x probably doesn't even exist. The original author's commented mention of the internal mappedIndex property in mapmenu.as demonstrates how much is left out here.
 Looks like it's all done in the gfx scaleform bit. 
  
