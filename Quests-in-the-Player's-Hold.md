@@ -5,9 +5,9 @@ To implement a "localised" aspect to the Skyui mod with an ultimate view of opti
 ## Current Status
 Current files:
 
-[Main file] https://github.com/lmstearn/skyui/blob/master/src/PauseMenu/QuestsPage.as
-[Mapmenu] https://github.com/lmstearn/skyui/blob/master/src/MapMenu/Map/MapMenu.as
-[For Global] https://github.com/lmstearn/skyui/blob/master/src/Common/Shared/coords.as
+[Main file](https://github.com/lmstearn/skyui/blob/master/src/PauseMenu/QuestsPage.as)
+[Mapmenu](https://github.com/lmstearn/skyui/blob/master/src/MapMenu/Map/MapMenu.as)
+[For Global](https://github.com/lmstearn/skyui/blob/master/src/Common/Shared/coords.as)
 
 
 Not functioning using CS6. The playerPosition array in Questspage can be defined in mapmenu as a public static var, however the variable only has a 0 value in mapmenu which is not even accessible to questspage.
