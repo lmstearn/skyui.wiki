@@ -20,4 +20,4 @@ The only other way is through Papyrus/SKSE. Need to set up special delegates for
 
 ## To the Future
 
-A dust gatherer. Perhaps the whole thing can be given an AS3 revamp someday.
+A dust gatherer. Perhaps the entire HUD can be given an AS3 revamp someday.
